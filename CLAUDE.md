@@ -156,3 +156,7 @@ All user state lives in `~/.hermes/`:
 
 Python 3.11+, managed with `uv`. ~40 core deps, unpinned.
 Optional extras: `[messaging]`, `[mcp]`, `[cron]`, `[pty]`, `[voice]`, `[rl]`, `[dev]`, `[all]`.
+
+## Strict Installation Decoupling
+
+Once installed (e.g., to ~/.local/bin), the project binary must NEVER depend on the local repository path for execution, configuration, or data. All paths must be relative to the installation root or use standard system config paths (~/.config).
