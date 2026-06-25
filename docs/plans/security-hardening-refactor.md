@@ -35,8 +35,8 @@ hermes-agent (NousResearch) is a capable self-improving AI agent with native MCP
 Fork: `celstnblacc/hermes-agent` (from `NousResearch/hermes-agent`).
 
 ```bash
-git clone https://github.com/celstnblacc/hermes-agent.git ~/DevOpsSec/hermes-agent
-cd ~/DevOpsSec/hermes-agent
+git clone https://github.com/celstnblacc/hermes-agent.git hermes-agent
+cd hermes-agent
 git remote add upstream https://github.com/NousResearch/hermes-agent.git
 ```
 
