@@ -15,3 +15,4 @@ All notable changes to this project will be documented in this file.
 - Retroactive CHANGELOG scaffold added to bring project into compliance
 - 2026-06-25: chore: remove personal workspace path from tracked files
 
+- 2026-06-25: chore: remove personal workspace path from tracked files
